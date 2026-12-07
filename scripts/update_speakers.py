@@ -92,6 +92,7 @@ def fetch_and_score(start: str, end: str, workers: int) -> pd.DataFrame:
     """
     from analysis.ingest.govinfo_bulk import run_incremental_bulk
     from analysis.ingest.govinfo_discovery import probe_packages
+    from analysis.ingest.govinfo_download import run_bulk_with_retries
 
     packages = probe_packages(start, end, workers=workers)
     if not packages:
@@ -107,6 +108,7 @@ def fetch_and_score(start: str, end: str, workers: int) -> pd.DataFrame:
             tmp_path,
             end=end,
             workers=workers,
+            runner=run_bulk_with_retries,
         )
         if deferred:
             LOG.warning("deferred %d incomplete package(s): %s", len(deferred), deferred)

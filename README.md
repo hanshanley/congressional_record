@@ -101,6 +101,9 @@ attributions, and the scheduled workflow runs the test suite before it publishes
 GovInfo discovery retries only unresolved dates through seven bounded attempts,
 with nearly 16 minutes of backoff plus request time to ride out temporary outages.
 If availability remains unknown, the update fails without publishing partial data.
+Scheduled updates retry a failed download batch up to three more times with backoff,
+including invalid ZIP responses that curl treats as successful downloads. Parsing
+failures and persistently unavailable archives still block publication.
 
 Congressional Record data courtesy of the U.S. Government Publishing Office via
 [GovInfo](https://www.govinfo.gov/). The parsed Hein corpus is from Gentzkow, Shapiro & Taddy,

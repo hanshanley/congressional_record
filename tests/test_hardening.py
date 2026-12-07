@@ -16,6 +16,9 @@ from crec.download import (  # noqa: E402
 )
 from crec.enumerate import next_month  # noqa: E402
 import datetime as dt  # noqa: E402
+import io  # noqa: E402
+import json  # noqa: E402
+import subprocess  # noqa: E402
 import zipfile  # noqa: E402
 
 import pyarrow.parquet as pq  # noqa: E402
@@ -201,6 +204,76 @@ def test_incremental_bulk_keeps_older_package_failures_strict(tmp_path) -> None:
             grace_days=2,
             runner=runner,
         )
+
+
+@pytest.mark.parametrize(
+    "failure", ["html", "empty", "missing", "http", "timeout", "permanent", "unparsed", None],
+)
+def test_scheduled_download_recovery_preserves_atomic_ingest(tmp_path, monkeypatch, failure):
+    from analysis.ingest import govinfo_download
+
+    pkg = "CREC-2026-12-03"
+    bulk, out = tmp_path / "bulk", tmp_path / "out"
+    bulk.mkdir()
+    dest = bulk / f"{pkg}.zip"
+
+    def archive(text):
+        buffer = io.BytesIO()
+        gid = f"{pkg}-house"
+        with zipfile.ZipFile(buffer, "w") as z:
+            z.writestr(f"{pkg}/mods.xml", (
+                '<mods><extension><congress>119</congress></extension>'
+                f'<relatedItem type="constituent" ID="id-{gid}">'
+                '<extension><granuleClass>HOUSE</granuleClass></extension>'
+                '</relatedItem></mods>'
+            ))
+            z.writestr(f"{pkg}/{gid}.htm", f"<pre>Mr. SMITH. {text}</pre>")
+        return buffer.getvalue()
+
+    dest.write_bytes(archive("Existing remarks."))
+    run_bulk([pkg], bulk, out, workers=1)
+    parquet = out / "turns/govinfo_bulk_119.parquet"
+    original = parquet.read_bytes()
+    attempts, delays = [], []
+
+    def download(command, **kwargs):
+        assert not dest.exists()
+        attempts.append(command)
+        if failure == "permanent" or (len(attempts) == 1 and failure):
+            if failure == "missing":
+                return
+            dest.write_bytes(b"" if failure == "empty" else b"<html>upstream error</html>")
+            if failure == "http":
+                raise subprocess.CalledProcessError(22, command)
+            if failure == "timeout":
+                raise subprocess.TimeoutExpired(command, kwargs["timeout"])
+            if failure == "unparsed":
+                with zipfile.ZipFile(dest, "w") as z:
+                    z.writestr("error.txt", "No transcript metadata")
+            return
+        dest.write_bytes(archive("Refreshed remarks."))
+
+    monkeypatch.setattr(govinfo_download.govinfo_bulk.subprocess, "run", download)
+    monkeypatch.setattr(govinfo_download.time, "sleep", delays.append)
+    if failure in {"permanent", "unparsed"}:
+        status = "download_failed" if failure == "permanent" else "empty_or_unparsed"
+        with pytest.raises(RuntimeError, match=status):
+            govinfo_download.run_bulk_with_retries([pkg], bulk, out, workers=1)
+        assert parquet.read_bytes() == original
+        manifest = json.loads((out / "coverage/govinfo_bulk_latest.json").read_text())
+        assert manifest["published"] is False
+    else:
+        assert govinfo_download.run_bulk_with_retries([pkg], bulk, out, workers=1) == 0
+        assert pq.read_table(parquet).to_pylist()[0]["text"] == "Refreshed remarks."
+
+    expected_delays = (
+        list(govinfo_download._RETRY_DELAYS) if failure == "permanent"
+        else [govinfo_download._RETRY_DELAYS[0]] if failure and failure != "unparsed"
+        else []
+    )
+    assert delays == expected_delays
+    assert len(attempts) == len(expected_delays) + 1
+    assert not dest.exists()
 
 
 def test_validation_sample_is_blinded_and_real_text_preserved() -> None:
