@@ -1,13 +1,13 @@
 {
   "congress": 119,
   "label": "Congress 119",
-  "generated_utc": "2026-12-09T00:00:00+00:00",
+  "generated_utc": "2026-12-10T00:00:00+00:00",
   "min_words": 25000,
   "top": 25,
   "coverage": {
     "speech_first_date": "2025-01-06",
-    "speech_last_date": "2026-12-09",
-    "speaker_days": 21770,
+    "speech_last_date": "2026-12-10",
+    "speaker_days": 21875,
     "members_with_speech": 553,
     "bills": 15951,
     "members_with_bills": 547,
@@ -493,21 +493,21 @@
       {
         "period": "2026-12",
         "party": "D",
-        "words": 186989,
-        "turns": 617,
-        "profanity_hits": 1,
+        "words": 245517,
+        "turns": 725,
+        "profanity_hits": 5,
         "slur_hits": 1,
-        "profanity_per_100k": 0.5347908166,
-        "slurs_per_100k": 0.5347908166
+        "profanity_per_100k": 2.0365188561,
+        "slurs_per_100k": 0.4073037712
       },
       {
         "period": "2026-12",
         "party": "R",
-        "words": 175538,
-        "turns": 944,
+        "words": 222151,
+        "turns": 1117,
         "profanity_hits": 8,
         "slur_hits": 0,
-        "profanity_per_100k": 4.5574177671,
+        "profanity_per_100k": 3.6011541699,
         "slurs_per_100k": 0.0
       }
     ],
@@ -1440,19 +1440,19 @@
         "period": "2026-12",
         "party": "D",
         "chamber": "house",
-        "words": 116647,
-        "turns": 429,
-        "profanity_hits": 1,
+        "words": 150137,
+        "turns": 490,
+        "profanity_hits": 5,
         "slur_hits": 1,
-        "profanity_per_100k": 0.8572873713,
-        "slurs_per_100k": 0.8572873713
+        "profanity_per_100k": 3.3302916669,
+        "slurs_per_100k": 0.6660583334
       },
       {
         "period": "2026-12",
         "party": "D",
         "chamber": "senate",
-        "words": 70342,
-        "turns": 188,
+        "words": 95380,
+        "turns": 235,
         "profanity_hits": 0,
         "slur_hits": 0,
         "profanity_per_100k": 0.0,
@@ -1462,22 +1462,22 @@
         "period": "2026-12",
         "party": "R",
         "chamber": "house",
-        "words": 112314,
-        "turns": 655,
+        "words": 131680,
+        "turns": 738,
         "profanity_hits": 6,
         "slur_hits": 0,
-        "profanity_per_100k": 5.342165714,
+        "profanity_per_100k": 4.5565006075,
         "slurs_per_100k": 0.0
       },
       {
         "period": "2026-12",
         "party": "R",
         "chamber": "senate",
-        "words": 63224,
-        "turns": 289,
+        "words": 90471,
+        "turns": 379,
         "profanity_hits": 2,
         "slur_hits": 0,
-        "profanity_per_100k": 3.1633556877,
+        "profanity_per_100k": 2.2106531375,
         "slurs_per_100k": 0.0
       }
     ],
@@ -1490,13 +1490,13 @@
           "party": "D",
           "state": "MA",
           "chamber": "house",
-          "words": 182817,
-          "turns": 930,
-          "active_days": 75,
-          "profanity_hits": 150,
-          "profanity_per_100k": 82.0492623771,
+          "words": 188930,
+          "turns": 953,
+          "active_days": 76,
+          "profanity_hits": 154,
+          "profanity_per_100k": 81.5116709893,
           "favorite_profanity_term": "hell",
-          "favorite_profanity_term_hits": 68,
+          "favorite_profanity_term_hits": 71,
           "member_url": "https://bioguide.congress.gov/search/bio/M000312"
         },
         {
@@ -1522,11 +1522,11 @@
           "party": "D",
           "state": "HI",
           "chamber": "senate",
-          "words": 100535,
-          "turns": 304,
-          "active_days": 86,
+          "words": 101415,
+          "turns": 305,
+          "active_days": 87,
           "profanity_hits": 34,
-          "profanity_per_100k": 33.8190679863,
+          "profanity_per_100k": 33.525612582,
           "favorite_profanity_term": "damn",
           "favorite_profanity_term_hits": 16,
           "member_url": "https://bioguide.congress.gov/search/bio/S001194"
@@ -1565,22 +1565,6 @@
         },
         {
           "rank": 6,
-          "bioguide": "S001208",
-          "speaker_name": "Ms. SLOTKIN",
-          "party": "D",
-          "state": "MI",
-          "chamber": "senate",
-          "words": 31014,
-          "turns": 46,
-          "active_days": 22,
-          "profanity_hits": 5,
-          "profanity_per_100k": 16.1217514671,
-          "favorite_profanity_term": "crap",
-          "favorite_profanity_term_hits": 3,
-          "member_url": "https://bioguide.congress.gov/search/bio/S001208"
-        },
-        {
-          "rank": 7,
           "bioguide": "T000278",
           "speaker_name": "Mr. TUBERVILLE",
           "party": "R",
@@ -1596,17 +1580,33 @@
           "member_url": "https://bioguide.congress.gov/search/bio/T000278"
         },
         {
+          "rank": 7,
+          "bioguide": "S001208",
+          "speaker_name": "Ms. SLOTKIN",
+          "party": "D",
+          "state": "MI",
+          "chamber": "senate",
+          "words": 32539,
+          "turns": 49,
+          "active_days": 23,
+          "profanity_hits": 5,
+          "profanity_per_100k": 15.3661759734,
+          "favorite_profanity_term": "crap",
+          "favorite_profanity_term_hits": 3,
+          "member_url": "https://bioguide.congress.gov/search/bio/S001208"
+        },
+        {
           "rank": 8,
           "bioguide": "S001150",
           "speaker_name": "Mr. SCHIFF",
           "party": "D",
           "state": "CA",
           "chamber": "senate",
-          "words": 113608,
-          "turns": 232,
-          "active_days": 63,
+          "words": 114391,
+          "turns": 236,
+          "active_days": 64,
           "profanity_hits": 17,
-          "profanity_per_100k": 14.9637349482,
+          "profanity_per_100k": 14.8613090191,
           "favorite_profanity_term": "damn",
           "favorite_profanity_term_hits": 11,
           "member_url": "https://bioguide.congress.gov/search/bio/S001150"
@@ -1620,11 +1620,11 @@
           "party": "D",
           "state": "TX",
           "chamber": "house",
-          "words": 153108,
-          "turns": 125,
-          "active_days": 72,
+          "words": 153269,
+          "turns": 126,
+          "active_days": 73,
           "slur_hits": 1,
-          "slurs_per_100k": 0.6531337357,
+          "slurs_per_100k": 0.6524476574,
           "member_url": "https://bioguide.congress.gov/search/bio/G000553"
         }
       ]
@@ -1639,13 +1639,13 @@
             "party": "D",
             "state": "MA",
             "chamber": "house",
-            "words": 182817,
-            "turns": 930,
-            "active_days": 75,
-            "profanity_hits": 150,
-            "profanity_per_100k": 82.0492623771,
+            "words": 188930,
+            "turns": 953,
+            "active_days": 76,
+            "profanity_hits": 154,
+            "profanity_per_100k": 81.5116709893,
             "favorite_profanity_term": "hell",
-            "favorite_profanity_term_hits": 68,
+            "favorite_profanity_term_hits": 71,
             "member_url": "https://bioguide.congress.gov/search/bio/M000312"
           },
           {
@@ -1671,11 +1671,11 @@
             "party": "R",
             "state": "FL",
             "chamber": "house",
-            "words": 49592,
-            "turns": 410,
-            "active_days": 29,
+            "words": 52426,
+            "turns": 421,
+            "active_days": 30,
             "profanity_hits": 7,
-            "profanity_per_100k": 14.1151798677,
+            "profanity_per_100k": 13.3521535116,
             "favorite_profanity_term": "damn",
             "favorite_profanity_term_hits": 7,
             "member_url": "https://bioguide.congress.gov/search/bio/M001199"
@@ -1687,11 +1687,11 @@
             "party": "R",
             "state": "TX",
             "chamber": "house",
-            "words": 125177,
-            "turns": 303,
-            "active_days": 51,
+            "words": 125511,
+            "turns": 308,
+            "active_days": 52,
             "profanity_hits": 15,
-            "profanity_per_100k": 11.9830320267,
+            "profanity_per_100k": 11.9511437245,
             "favorite_profanity_term": "damn",
             "favorite_profanity_term_hits": 5,
             "member_url": "https://bioguide.congress.gov/search/bio/R000614"
@@ -1735,11 +1735,11 @@
             "party": "R",
             "state": "KY",
             "chamber": "house",
-            "words": 47107,
-            "turns": 76,
-            "active_days": 20,
+            "words": 49582,
+            "turns": 85,
+            "active_days": 21,
             "profanity_hits": 4,
-            "profanity_per_100k": 8.4913070244,
+            "profanity_per_100k": 8.0674438304,
             "favorite_profanity_term": "damn",
             "favorite_profanity_term_hits": 4,
             "member_url": "https://bioguide.congress.gov/search/bio/M001184"
@@ -1769,11 +1769,11 @@
             "party": "D",
             "state": "TX",
             "chamber": "house",
-            "words": 153108,
-            "turns": 125,
-            "active_days": 72,
+            "words": 153269,
+            "turns": 126,
+            "active_days": 73,
             "slur_hits": 1,
-            "slurs_per_100k": 0.6531337357,
+            "slurs_per_100k": 0.6524476574,
             "member_url": "https://bioguide.congress.gov/search/bio/G000553"
           }
         ]
@@ -1787,11 +1787,11 @@
             "party": "D",
             "state": "HI",
             "chamber": "senate",
-            "words": 100535,
-            "turns": 304,
-            "active_days": 86,
+            "words": 101415,
+            "turns": 305,
+            "active_days": 87,
             "profanity_hits": 34,
-            "profanity_per_100k": 33.8190679863,
+            "profanity_per_100k": 33.525612582,
             "favorite_profanity_term": "damn",
             "favorite_profanity_term_hits": 16,
             "member_url": "https://bioguide.congress.gov/search/bio/S001194"
@@ -1830,22 +1830,6 @@
           },
           {
             "rank": 4,
-            "bioguide": "S001208",
-            "speaker_name": "Ms. SLOTKIN",
-            "party": "D",
-            "state": "MI",
-            "chamber": "senate",
-            "words": 31014,
-            "turns": 46,
-            "active_days": 22,
-            "profanity_hits": 5,
-            "profanity_per_100k": 16.1217514671,
-            "favorite_profanity_term": "crap",
-            "favorite_profanity_term_hits": 3,
-            "member_url": "https://bioguide.congress.gov/search/bio/S001208"
-          },
-          {
-            "rank": 5,
             "bioguide": "T000278",
             "speaker_name": "Mr. TUBERVILLE",
             "party": "R",
@@ -1861,17 +1845,33 @@
             "member_url": "https://bioguide.congress.gov/search/bio/T000278"
           },
           {
+            "rank": 5,
+            "bioguide": "S001208",
+            "speaker_name": "Ms. SLOTKIN",
+            "party": "D",
+            "state": "MI",
+            "chamber": "senate",
+            "words": 32539,
+            "turns": 49,
+            "active_days": 23,
+            "profanity_hits": 5,
+            "profanity_per_100k": 15.3661759734,
+            "favorite_profanity_term": "crap",
+            "favorite_profanity_term_hits": 3,
+            "member_url": "https://bioguide.congress.gov/search/bio/S001208"
+          },
+          {
             "rank": 6,
             "bioguide": "S001150",
             "speaker_name": "Mr. SCHIFF",
             "party": "D",
             "state": "CA",
             "chamber": "senate",
-            "words": 113608,
-            "turns": 232,
-            "active_days": 63,
+            "words": 114391,
+            "turns": 236,
+            "active_days": 64,
             "profanity_hits": 17,
-            "profanity_per_100k": 14.9637349482,
+            "profanity_per_100k": 14.8613090191,
             "favorite_profanity_term": "damn",
             "favorite_profanity_term_hits": 11,
             "member_url": "https://bioguide.congress.gov/search/bio/S001150"
@@ -1883,11 +1883,11 @@
             "party": "D",
             "state": "OR",
             "chamber": "senate",
-            "words": 267773,
-            "turns": 760,
-            "active_days": 86,
+            "words": 268143,
+            "turns": 761,
+            "active_days": 87,
             "profanity_hits": 29,
-            "profanity_per_100k": 10.8300687523,
+            "profanity_per_100k": 10.8151247655,
             "favorite_profanity_term": "damn",
             "favorite_profanity_term_hits": 18,
             "member_url": "https://bioguide.congress.gov/search/bio/M001176"
@@ -1899,11 +1899,11 @@
             "party": "D",
             "state": "NV",
             "chamber": "senate",
-            "words": 47297,
-            "turns": 136,
-            "active_days": 52,
+            "words": 47603,
+            "turns": 138,
+            "active_days": 53,
             "profanity_hits": 5,
-            "profanity_per_100k": 10.5714950208,
+            "profanity_per_100k": 10.5035396929,
             "favorite_profanity_term": "damn",
             "favorite_profanity_term_hits": 5,
             "member_url": "https://bioguide.congress.gov/search/bio/R000608"
@@ -1938,8 +1938,8 @@
       },
       {
         "term": "hell",
-        "leader_hits": 68,
-        "total_hits": 167,
+        "leader_hits": 71,
+        "total_hits": 170,
         "variants": [
           "hell of a",
           "what the hell"
@@ -1951,7 +1951,7 @@
             "party": "D",
             "state": "MA",
             "chamber": "house",
-            "hits": 68,
+            "hits": 71,
             "member_url": "https://bioguide.congress.gov/search/bio/M000312"
           }
         ]
@@ -2001,7 +2001,7 @@
       {
         "term": "ass",
         "leader_hits": 4,
-        "total_hits": 17,
+        "total_hits": 18,
         "variants": [
           "ass",
           "asses",
@@ -3361,7 +3361,7 @@
         "state": "MA",
         "chamber": "house",
         "term": "hell",
-        "hits": 68,
+        "hits": 71,
         "variants": [
           "hell of a",
           "what the hell"
@@ -3778,6 +3778,18 @@
         ]
       },
       {
+        "bioguide": "M000312",
+        "speaker_name": "Mr. McGOVERN",
+        "party": "D",
+        "state": "MA",
+        "chamber": "house",
+        "term": "ass",
+        "hits": 3,
+        "variants": [
+          "ass"
+        ]
+      },
+      {
         "bioguide": "S001208",
         "speaker_name": "Ms. SLOTKIN",
         "party": "D",
@@ -3898,18 +3910,6 @@
         "hits": 3,
         "variants": [
           "screw you"
-        ]
-      },
-      {
-        "bioguide": "M000312",
-        "speaker_name": "Mr. McGOVERN",
-        "party": "D",
-        "state": "MA",
-        "chamber": "house",
-        "term": "ass",
-        "hits": 2,
-        "variants": [
-          "ass"
         ]
       },
       {
@@ -5433,8 +5433,8 @@
         },
         {
           "term": "hell",
-          "leader_hits": 68,
-          "total_hits": 112,
+          "leader_hits": 71,
+          "total_hits": 115,
           "variants": [
             "hell of a",
             "what the hell"
@@ -5446,7 +5446,7 @@
               "party": "D",
               "state": "MA",
               "chamber": "house",
-              "hits": 68,
+              "hits": 71,
               "member_url": "https://bioguide.congress.gov/search/bio/M000312"
             }
           ]
@@ -5469,6 +5469,25 @@
               "chamber": "house",
               "hits": 4,
               "member_url": "https://bioguide.congress.gov/search/bio/S001183"
+            }
+          ]
+        },
+        {
+          "term": "ass",
+          "leader_hits": 3,
+          "total_hits": 4,
+          "variants": [
+            "ass"
+          ],
+          "leaders": [
+            {
+              "bioguide": "M000312",
+              "speaker_name": "Mr. McGOVERN",
+              "party": "D",
+              "state": "MA",
+              "chamber": "house",
+              "hits": 3,
+              "member_url": "https://bioguide.congress.gov/search/bio/M000312"
             }
           ]
         },
@@ -5507,25 +5526,6 @@
               "chamber": "house",
               "hits": 3,
               "member_url": "https://bioguide.congress.gov/search/bio/S001183"
-            }
-          ]
-        },
-        {
-          "term": "ass",
-          "leader_hits": 2,
-          "total_hits": 3,
-          "variants": [
-            "ass"
-          ],
-          "leaders": [
-            {
-              "bioguide": "M000312",
-              "speaker_name": "Mr. McGOVERN",
-              "party": "D",
-              "state": "MA",
-              "chamber": "house",
-              "hits": 2,
-              "member_url": "https://bioguide.congress.gov/search/bio/M000312"
             }
           ]
         },
@@ -5888,36 +5888,36 @@
     },
     "parties": {
       "D": {
-        "words": 7509763,
-        "profanity_hits": 422,
+        "words": 7568291,
+        "profanity_hits": 426,
         "slur_hits": 2,
-        "profanity_per_100k": 5.61935176915703,
-        "slurs_per_100k": 0.026631998905957487
+        "profanity_per_100k": 5.628747626115328,
+        "slurs_per_100k": 0.02642604519302971
       },
       "R": {
-        "words": 5956900,
+        "words": 6003513,
         "profanity_hits": 266,
         "slur_hits": 12,
-        "profanity_per_100k": 4.465409860833655,
-        "slurs_per_100k": 0.20144706139099197
+        "profanity_per_100k": 4.430739135569457,
+        "slurs_per_100k": 0.1998829685219304
       }
     },
     "highlights": [
       {
         "key": "profanity",
         "label": "Profanity",
-        "democratic_rate": 5.61935176915703,
-        "republican_rate": 4.465409860833655,
-        "difference": 1.1539419083233744,
+        "democratic_rate": 5.628747626115328,
+        "republican_rate": 4.430739135569457,
+        "difference": 1.1980084905458712,
         "higher_party": "Democrats",
         "leader_name": "Mr. McGOVERN",
-        "leader_rate": 82.04926237713123,
+        "leader_rate": 81.51167098925528,
         "top_members": [
           {
             "rank": 1,
             "name": "Mr. McGOVERN",
             "party": "D",
-            "rate": 82.04926237713123
+            "rate": 81.51167098925528
           },
           {
             "rank": 2,
@@ -5929,25 +5929,25 @@
             "rank": 3,
             "name": "Mr. SCHATZ",
             "party": "D",
-            "rate": 33.81906798627344
+            "rate": 33.52561258196519
           }
         ]
       },
       {
         "key": "slurs",
         "label": "Slurs",
-        "democratic_rate": 0.026631998905957487,
-        "republican_rate": 0.20144706139099197,
-        "difference": -0.17481506248503448,
+        "democratic_rate": 0.02642604519302971,
+        "republican_rate": 0.1998829685219304,
+        "difference": -0.1734569233289007,
         "higher_party": "Republicans",
         "leader_name": "Mr. GREEN of Texas",
-        "leader_rate": 0.6531337356637145,
+        "leader_rate": 0.6524476573866862,
         "top_members": [
           {
             "rank": 1,
             "name": "Mr. GREEN of Texas",
             "party": "D",
-            "rate": 0.6531337356637145
+            "rate": 0.6524476573866862
           }
         ]
       }
@@ -5957,7 +5957,7 @@
     "explanation": {
       "shown": "The charts show monthly Democratic and Republican rates for profanity and slurs, plus the highest-rate members in Congress 119. Rates are hits per 100,000 attributed spoken words.",
       "examined": "The trend panels compare party-wide rates over time. Member panels show the highest nonzero rates among speakers with substantial floor remarks.",
-      "finding": "Democrats have the higher aggregate profanity rate (5.6 versus 4.5 per 100,000 words). Mr. McGOVERN has the highest eligible profanity rate at 82.0 per 100,000 words. Republicans have the higher aggregate slurs rate (0.2 versus 0.026632 per 100,000 words). Mr. GREEN of Texas has the highest eligible slurs rate at 0.7 per 100,000 words.",
+      "finding": "Democrats have the higher aggregate profanity rate (5.6 versus 4.4 per 100,000 words). Mr. McGOVERN has the highest eligible profanity rate at 81.5 per 100,000 words. Republicans have the higher aggregate slurs rate (0.2 versus 0.026426 per 100,000 words). Mr. GREEN of Texas has the highest eligible slurs rate at 0.7 per 100,000 words.",
       "limitation": "These are descriptive word-pattern counts, not judgments about intent. Quoted profanity and quoted slurs are excluded from a speaker's rate, but a member who repeats a slur to condemn or describe it is still counted."
     }
   },
@@ -5966,9 +5966,9 @@
       {
         "rank": 1,
         "bioguide": "D000563",
-        "turns": 1923,
-        "words": 435288,
-        "active_days": 255,
+        "turns": 1930,
+        "words": 438024,
+        "active_days": 256,
         "profanity_hits": 7,
         "profanity_quoted_hits": 3,
         "profanity_terms": "{\"damn\":3,\"damned\":3,\"effing\":1}",
@@ -5983,15 +5983,15 @@
         "party": "D",
         "state": "IL",
         "chamber": "senate",
-        "profanity_per_100k": 1.6081307089,
+        "profanity_per_100k": 1.5980859496,
         "member_url": "https://bioguide.congress.gov/search/bio/D000563"
       },
       {
         "rank": 2,
         "bioguide": "S000148",
-        "turns": 1341,
-        "words": 423572,
-        "active_days": 271,
+        "turns": 1344,
+        "words": 424066,
+        "active_days": 272,
         "profanity_hits": 38,
         "profanity_quoted_hits": 5,
         "profanity_terms": "{\"crap\":1,\"damn\":21,\"damned\":2,\"hell of a\":1,\"screw you\":1,\"what the hell\":12}",
@@ -6006,15 +6006,15 @@
         "party": "D",
         "state": "NY",
         "chamber": "senate",
-        "profanity_per_100k": 8.9713201061,
+        "profanity_per_100k": 8.9608692986,
         "member_url": "https://bioguide.congress.gov/search/bio/S000148"
       },
       {
         "rank": 3,
         "bioguide": "T000250",
-        "turns": 3412,
-        "words": 342632,
-        "active_days": 277,
+        "turns": 3416,
+        "words": 343453,
+        "active_days": 278,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -6035,9 +6035,9 @@
       {
         "rank": 4,
         "bioguide": "M001176",
-        "turns": 760,
-        "words": 267773,
-        "active_days": 86,
+        "turns": 761,
+        "words": 268143,
+        "active_days": 87,
         "profanity_hits": 29,
         "profanity_quoted_hits": 1,
         "profanity_terms": "{\"bullshit\":1,\"damn\":17,\"damned\":1,\"hell of a\":3,\"shit\":1,\"what the hell\":6}",
@@ -6052,15 +6052,15 @@
         "party": "D",
         "state": "OR",
         "chamber": "senate",
-        "profanity_per_100k": 10.8300687523,
+        "profanity_per_100k": 10.8151247655,
         "member_url": "https://bioguide.congress.gov/search/bio/M001176"
       },
       {
         "rank": 5,
         "bioguide": "B001261",
-        "turns": 1713,
-        "words": 255836,
-        "active_days": 268,
+        "turns": 1720,
+        "words": 257179,
+        "active_days": 269,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -6104,14 +6104,14 @@
       {
         "rank": 7,
         "bioguide": "M000312",
-        "turns": 930,
-        "words": 182817,
-        "active_days": 75,
-        "profanity_hits": 150,
+        "turns": 953,
+        "words": 188930,
+        "active_days": 76,
+        "profanity_hits": 154,
         "profanity_quoted_hits": 0,
-        "profanity_terms": "{\"ass\":2,\"batshit\":1,\"bullshit\":2,\"crap\":2,\"crappy\":7,\"damn\":56,\"damned\":9,\"frigging\":1,\"goddamned\":1,\"hell of a\":14,\"pissed off\":1,\"what the hell\":54}",
+        "profanity_terms": "{\"ass\":3,\"batshit\":1,\"bullshit\":2,\"crap\":2,\"crappy\":7,\"damn\":56,\"damned\":9,\"frigging\":1,\"goddamned\":1,\"hell of a\":15,\"pissed off\":1,\"what the hell\":56}",
         "favorite_profanity_term": "hell",
-        "favorite_profanity_term_hits": 68,
+        "favorite_profanity_term_hits": 71,
         "bills_sponsored": 19,
         "bills_passed": 1,
         "bills_enacted": 0,
@@ -6121,11 +6121,34 @@
         "party": "D",
         "state": "MA",
         "chamber": "house",
-        "profanity_per_100k": 82.0492623771,
+        "profanity_per_100k": 81.5116709893,
         "member_url": "https://bioguide.congress.gov/search/bio/M000312"
       },
       {
         "rank": 8,
+        "bioguide": "B001288",
+        "turns": 888,
+        "words": 187155,
+        "active_days": 43,
+        "profanity_hits": 6,
+        "profanity_quoted_hits": 0,
+        "profanity_terms": "{\"ass\":4,\"hell of a\":1,\"screw you\":1}",
+        "favorite_profanity_term": "ass",
+        "favorite_profanity_term_hits": 4,
+        "bills_sponsored": 91,
+        "bills_passed": 1,
+        "bills_enacted": 0,
+        "passage_share": 0.010989011,
+        "enactment_share": 0.0,
+        "speaker_name": "Mr. BOOKER",
+        "party": "D",
+        "state": "NJ",
+        "chamber": "senate",
+        "profanity_per_100k": 3.2058988539,
+        "member_url": "https://bioguide.congress.gov/search/bio/B001288"
+      },
+      {
+        "rank": 9,
         "bioguide": "C001056",
         "turns": 313,
         "words": 182137,
@@ -6146,29 +6169,6 @@
         "chamber": "senate",
         "profanity_per_100k": 0.0,
         "member_url": "https://bioguide.congress.gov/search/bio/C001056"
-      },
-      {
-        "rank": 9,
-        "bioguide": "B001288",
-        "turns": 881,
-        "words": 181974,
-        "active_days": 42,
-        "profanity_hits": 6,
-        "profanity_quoted_hits": 0,
-        "profanity_terms": "{\"ass\":4,\"hell of a\":1,\"screw you\":1}",
-        "favorite_profanity_term": "ass",
-        "favorite_profanity_term_hits": 4,
-        "bills_sponsored": 91,
-        "bills_passed": 1,
-        "bills_enacted": 0,
-        "passage_share": 0.010989011,
-        "enactment_share": 0.0,
-        "speaker_name": "Mr. BOOKER",
-        "party": "D",
-        "state": "NJ",
-        "chamber": "senate",
-        "profanity_per_100k": 3.2971743216,
-        "member_url": "https://bioguide.congress.gov/search/bio/B001288"
       },
       {
         "rank": 10,
@@ -6196,9 +6196,9 @@
       {
         "rank": 11,
         "bioguide": "G000386",
-        "turns": 491,
-        "words": 161991,
-        "active_days": 232,
+        "turns": 493,
+        "words": 163228,
+        "active_days": 233,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -6219,9 +6219,9 @@
       {
         "rank": 12,
         "bioguide": "K000384",
-        "turns": 279,
-        "words": 157897,
-        "active_days": 87,
+        "turns": 280,
+        "words": 159134,
+        "active_days": 88,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -6242,9 +6242,9 @@
       {
         "rank": 13,
         "bioguide": "G000553",
-        "turns": 125,
-        "words": 153108,
-        "active_days": 72,
+        "turns": 126,
+        "words": 153269,
+        "active_days": 73,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -6265,9 +6265,9 @@
       {
         "rank": 14,
         "bioguide": "W000800",
-        "turns": 287,
-        "words": 150701,
-        "active_days": 115,
+        "turns": 289,
+        "words": 151906,
+        "active_days": 116,
         "profanity_hits": 5,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"damned\":5}",
@@ -6282,7 +6282,7 @@
         "party": "D",
         "state": "VT",
         "chamber": "senate",
-        "profanity_per_100k": 3.3178280171,
+        "profanity_per_100k": 3.2915092228,
         "member_url": "https://bioguide.congress.gov/search/bio/W000800"
       },
       {
@@ -6357,9 +6357,9 @@
       {
         "rank": 18,
         "bioguide": "M001111",
-        "turns": 226,
-        "words": 131188,
-        "active_days": 89,
+        "turns": 227,
+        "words": 131676,
+        "active_days": 90,
         "profanity_hits": 2,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"damned\":2}",
@@ -6374,7 +6374,7 @@
         "party": "D",
         "state": "WA",
         "chamber": "senate",
-        "profanity_per_100k": 1.5245296826,
+        "profanity_per_100k": 1.5188796744,
         "member_url": "https://bioguide.congress.gov/search/bio/M001111"
       },
       {
@@ -6403,9 +6403,9 @@
       {
         "rank": 20,
         "bioguide": "R000614",
-        "turns": 303,
-        "words": 125177,
-        "active_days": 51,
+        "turns": 308,
+        "words": 125511,
+        "active_days": 52,
         "profanity_hits": 15,
         "profanity_quoted_hits": 2,
         "profanity_terms": "{\"crap\":3,\"crappy\":1,\"damn\":5,\"fricking\":1,\"frigging\":3,\"hell of a\":1,\"piss off\":1}",
@@ -6420,15 +6420,15 @@
         "party": "R",
         "state": "TX",
         "chamber": "house",
-        "profanity_per_100k": 11.9830320267,
+        "profanity_per_100k": 11.9511437245,
         "member_url": "https://bioguide.congress.gov/search/bio/R000614"
       },
       {
         "rank": 21,
         "bioguide": "V000128",
-        "turns": 306,
-        "words": 125127,
-        "active_days": 86,
+        "turns": 307,
+        "words": 125164,
+        "active_days": 87,
         "profanity_hits": 9,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"damn\":7,\"what the hell\":2}",
@@ -6443,7 +6443,7 @@
         "party": "D",
         "state": "MD",
         "chamber": "senate",
-        "profanity_per_100k": 7.1926922247,
+        "profanity_per_100k": 7.1905659774,
         "member_url": "https://bioguide.congress.gov/search/bio/V000128"
       },
       {
@@ -6495,9 +6495,9 @@
       {
         "rank": 24,
         "bioguide": "R000606",
-        "turns": 435,
-        "words": 117904,
-        "active_days": 53,
+        "turns": 437,
+        "words": 118541,
+        "active_days": 54,
         "profanity_hits": 1,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"damn\":1}",
@@ -6512,7 +6512,7 @@
         "party": "D",
         "state": "MD",
         "chamber": "house",
-        "profanity_per_100k": 0.8481476455,
+        "profanity_per_100k": 0.8435899815,
         "member_url": "https://bioguide.congress.gov/search/bio/R000606"
       },
       {
@@ -6844,9 +6844,9 @@
       {
         "rank": 8,
         "bioguide": "C001113",
-        "turns": 90,
-        "words": 43445,
-        "active_days": 44,
+        "turns": 92,
+        "words": 46023,
+        "active_days": 45,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -6930,9 +6930,9 @@
       {
         "rank": 10,
         "bioguide": "D000563",
-        "turns": 1923,
-        "words": 435288,
-        "active_days": 255,
+        "turns": 1930,
+        "words": 438024,
+        "active_days": 256,
         "profanity_hits": 7,
         "profanity_quoted_hits": 3,
         "profanity_terms": "{\"damn\":3,\"damned\":3,\"effing\":1}",
@@ -6947,7 +6947,7 @@
         "party": "D",
         "state": "IL",
         "chamber": "senate",
-        "profanity_per_100k": 1.6081307089,
+        "profanity_per_100k": 1.5980859496,
         "member_url": "https://bioguide.congress.gov/search/bio/D000563",
         "examples": [
           {
@@ -6973,9 +6973,9 @@
       {
         "rank": 11,
         "bioguide": "C001075",
-        "turns": 203,
-        "words": 84837,
-        "active_days": 66,
+        "turns": 207,
+        "words": 87973,
+        "active_days": 67,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -7102,9 +7102,9 @@
       {
         "rank": 14,
         "bioguide": "M001176",
-        "turns": 760,
-        "words": 267773,
-        "active_days": 86,
+        "turns": 761,
+        "words": 268143,
+        "active_days": 87,
         "profanity_hits": 29,
         "profanity_quoted_hits": 1,
         "profanity_terms": "{\"bullshit\":1,\"damn\":17,\"damned\":1,\"hell of a\":3,\"shit\":1,\"what the hell\":6}",
@@ -7119,7 +7119,7 @@
         "party": "D",
         "state": "OR",
         "chamber": "senate",
-        "profanity_per_100k": 10.8300687523,
+        "profanity_per_100k": 10.8151247655,
         "member_url": "https://bioguide.congress.gov/search/bio/M001176",
         "examples": [
           {
@@ -7274,9 +7274,9 @@
       {
         "rank": 18,
         "bioguide": "B001288",
-        "turns": 881,
-        "words": 181974,
-        "active_days": 42,
+        "turns": 888,
+        "words": 187155,
+        "active_days": 43,
         "profanity_hits": 6,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"ass\":4,\"hell of a\":1,\"screw you\":1}",
@@ -7291,7 +7291,7 @@
         "party": "D",
         "state": "NJ",
         "chamber": "senate",
-        "profanity_per_100k": 3.2971743216,
+        "profanity_per_100k": 3.2058988539,
         "member_url": "https://bioguide.congress.gov/search/bio/B001288",
         "examples": [
           {
@@ -7403,9 +7403,9 @@
       {
         "rank": 21,
         "bioguide": "E000295",
-        "turns": 160,
-        "words": 32343,
-        "active_days": 51,
+        "turns": 163,
+        "words": 35945,
+        "active_days": 52,
         "profanity_hits": 0,
         "profanity_quoted_hits": 1,
         "profanity_terms": "{}",
@@ -7532,9 +7532,9 @@
       {
         "rank": 24,
         "bioguide": "S001150",
-        "turns": 232,
-        "words": 113608,
-        "active_days": 63,
+        "turns": 236,
+        "words": 114391,
+        "active_days": 64,
         "profanity_hits": 17,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"bastard\":1,\"bastards\":1,\"damn\":7,\"damned\":4,\"hell of a\":3,\"pissing off\":1}",
@@ -7549,7 +7549,7 @@
         "party": "D",
         "state": "CA",
         "chamber": "senate",
-        "profanity_per_100k": 14.9637349482,
+        "profanity_per_100k": 14.8613090191,
         "member_url": "https://bioguide.congress.gov/search/bio/S001150",
         "examples": [
           {
@@ -7663,9 +7663,9 @@
       {
         "rank": 2,
         "bioguide": "P000595",
-        "turns": 122,
-        "words": 49361,
-        "active_days": 61,
+        "turns": 124,
+        "words": 49776,
+        "active_days": 62,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -7921,9 +7921,9 @@
       {
         "rank": 8,
         "bioguide": "G000386",
-        "turns": 491,
-        "words": 161991,
-        "active_days": 232,
+        "turns": 493,
+        "words": 163228,
+        "active_days": 233,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -7964,9 +7964,9 @@
       {
         "rank": 9,
         "bioguide": "M001215",
-        "turns": 107,
-        "words": 20186,
-        "active_days": 48,
+        "turns": 108,
+        "words": 20517,
+        "active_days": 49,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -7977,7 +7977,7 @@
         "bills_enacted": 0,
         "passage_share": 0.1568627451,
         "enactment_share": 0.0,
-        "speaker_name": "Mrs. MILLER-MEEKS",
+        "speaker_name": "Ms. MILLER-MEEKS",
         "party": "R",
         "state": "IA",
         "chamber": "house",
@@ -8308,9 +8308,9 @@
       {
         "rank": 17,
         "bioguide": "H001072",
-        "turns": 482,
-        "words": 64295,
-        "active_days": 54,
+        "turns": 483,
+        "words": 64311,
+        "active_days": 55,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -8351,9 +8351,9 @@
       {
         "rank": 18,
         "bioguide": "E000295",
-        "turns": 160,
-        "words": 32343,
-        "active_days": 51,
+        "turns": 163,
+        "words": 35945,
+        "active_days": 52,
         "profanity_hits": 0,
         "profanity_quoted_hits": 1,
         "profanity_terms": "{}",
@@ -8480,9 +8480,9 @@
       {
         "rank": 21,
         "bioguide": "H001100",
-        "turns": 51,
-        "words": 9525,
-        "active_days": 30,
+        "turns": 52,
+        "words": 9735,
+        "active_days": 31,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -8652,9 +8652,9 @@
       {
         "rank": 25,
         "bioguide": "C001113",
-        "turns": 90,
-        "words": 43445,
-        "active_days": 44,
+        "turns": 92,
+        "words": 46023,
+        "active_days": 45,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -8906,9 +8906,9 @@
       {
         "rank": 6,
         "bioguide": "M000934",
-        "turns": 245,
-        "words": 58183,
-        "active_days": 68,
+        "turns": 256,
+        "words": 58968,
+        "active_days": 69,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -8980,9 +8980,9 @@
       {
         "rank": 8,
         "bioguide": "V000135",
-        "turns": 13,
-        "words": 3490,
-        "active_days": 10,
+        "turns": 15,
+        "words": 4164,
+        "active_days": 11,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -9017,9 +9017,9 @@
       {
         "rank": 9,
         "bioguide": "B001319",
-        "turns": 105,
-        "words": 31225,
-        "active_days": 48,
+        "turns": 111,
+        "words": 31778,
+        "active_days": 49,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -9153,9 +9153,9 @@
       {
         "rank": 13,
         "bioguide": "C001075",
-        "turns": 203,
-        "words": 84837,
-        "active_days": 66,
+        "turns": 207,
+        "words": 87973,
+        "active_days": 67,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -9215,9 +9215,9 @@
       {
         "rank": 15,
         "bioguide": "E000295",
-        "turns": 160,
-        "words": 32343,
-        "active_days": 51,
+        "turns": 163,
+        "words": 35945,
+        "active_days": 52,
         "profanity_hits": 0,
         "profanity_quoted_hits": 1,
         "profanity_terms": "{}",
@@ -9277,9 +9277,9 @@
       {
         "rank": 17,
         "bioguide": "P000595",
-        "turns": 122,
-        "words": 49361,
-        "active_days": 61,
+        "turns": 124,
+        "words": 49776,
+        "active_days": 62,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -9339,9 +9339,9 @@
       {
         "rank": 19,
         "bioguide": "L000575",
-        "turns": 165,
-        "words": 87297,
-        "active_days": 57,
+        "turns": 168,
+        "words": 88773,
+        "active_days": 58,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -9432,9 +9432,9 @@
       {
         "rank": 22,
         "bioguide": "P000613",
-        "turns": 42,
-        "words": 12545,
-        "active_days": 30,
+        "turns": 43,
+        "words": 12752,
+        "active_days": 31,
         "profanity_hits": 0,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{}",
@@ -9463,9 +9463,9 @@
       {
         "rank": 23,
         "bioguide": "K000377",
-        "turns": 118,
-        "words": 35330,
-        "active_days": 39,
+        "turns": 119,
+        "words": 35993,
+        "active_days": 40,
         "profanity_hits": 1,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"pissed off\":1}",
@@ -9480,7 +9480,7 @@
         "party": "D",
         "state": "AZ",
         "chamber": "senate",
-        "profanity_per_100k": 2.8304557034,
+        "profanity_per_100k": 2.7783180063,
         "member_url": "https://bioguide.congress.gov/search/bio/K000377",
         "examples": [
           {
@@ -9525,9 +9525,9 @@
       {
         "rank": 25,
         "bioguide": "T000476",
-        "turns": 167,
-        "words": 50866,
-        "active_days": 59,
+        "turns": 168,
+        "words": 51128,
+        "active_days": 60,
         "profanity_hits": 5,
         "profanity_quoted_hits": 3,
         "profanity_terms": "{\"bastards\":2,\"damn\":3}",
@@ -9542,7 +9542,7 @@
         "party": "R",
         "state": "NC",
         "chamber": "senate",
-        "profanity_per_100k": 9.8297487516,
+        "profanity_per_100k": 9.7793772493,
         "member_url": "https://bioguide.congress.gov/search/bio/T000476",
         "examples": [
           {
@@ -9558,14 +9558,14 @@
       {
         "rank": 1,
         "bioguide": "M000312",
-        "turns": 930,
-        "words": 182817,
-        "active_days": 75,
-        "profanity_hits": 150,
+        "turns": 953,
+        "words": 188930,
+        "active_days": 76,
+        "profanity_hits": 154,
         "profanity_quoted_hits": 0,
-        "profanity_terms": "{\"ass\":2,\"batshit\":1,\"bullshit\":2,\"crap\":2,\"crappy\":7,\"damn\":56,\"damned\":9,\"frigging\":1,\"goddamned\":1,\"hell of a\":14,\"pissed off\":1,\"what the hell\":54}",
+        "profanity_terms": "{\"ass\":3,\"batshit\":1,\"bullshit\":2,\"crap\":2,\"crappy\":7,\"damn\":56,\"damned\":9,\"frigging\":1,\"goddamned\":1,\"hell of a\":15,\"pissed off\":1,\"what the hell\":56}",
         "favorite_profanity_term": "hell",
-        "favorite_profanity_term_hits": 68,
+        "favorite_profanity_term_hits": 71,
         "bills_sponsored": 19,
         "bills_passed": 1,
         "bills_enacted": 0,
@@ -9575,7 +9575,7 @@
         "party": "D",
         "state": "MA",
         "chamber": "house",
-        "profanity_per_100k": 82.0492623771,
+        "profanity_per_100k": 81.5116709893,
         "member_url": "https://bioguide.congress.gov/search/bio/M000312"
       },
       {
@@ -9604,9 +9604,9 @@
       {
         "rank": 3,
         "bioguide": "S001194",
-        "turns": 304,
-        "words": 100535,
-        "active_days": 86,
+        "turns": 305,
+        "words": 101415,
+        "active_days": 87,
         "profanity_hits": 34,
         "profanity_quoted_hits": 2,
         "profanity_terms": "{\"crap\":1,\"dammit\":1,\"damn\":12,\"damned\":3,\"hell of a\":1,\"pissed off\":5,\"what the hell\":11}",
@@ -9621,7 +9621,7 @@
         "party": "D",
         "state": "HI",
         "chamber": "senate",
-        "profanity_per_100k": 33.8190679863,
+        "profanity_per_100k": 33.525612582,
         "member_url": "https://bioguide.congress.gov/search/bio/S001194"
       },
       {
@@ -9672,29 +9672,6 @@
       },
       {
         "rank": 6,
-        "bioguide": "S001208",
-        "turns": 46,
-        "words": 31014,
-        "active_days": 22,
-        "profanity_hits": 5,
-        "profanity_quoted_hits": 0,
-        "profanity_terms": "{\"crap\":3,\"damn\":1,\"piss off\":1}",
-        "favorite_profanity_term": "crap",
-        "favorite_profanity_term_hits": 3,
-        "bills_sponsored": 28,
-        "bills_passed": 0,
-        "bills_enacted": 0,
-        "passage_share": 0.0,
-        "enactment_share": 0.0,
-        "speaker_name": "Ms. SLOTKIN",
-        "party": "D",
-        "state": "MI",
-        "chamber": "senate",
-        "profanity_per_100k": 16.1217514671,
-        "member_url": "https://bioguide.congress.gov/search/bio/S001208"
-      },
-      {
-        "rank": 7,
         "bioguide": "T000278",
         "turns": 78,
         "words": 58071,
@@ -9717,11 +9694,34 @@
         "member_url": "https://bioguide.congress.gov/search/bio/T000278"
       },
       {
+        "rank": 7,
+        "bioguide": "S001208",
+        "turns": 49,
+        "words": 32539,
+        "active_days": 23,
+        "profanity_hits": 5,
+        "profanity_quoted_hits": 0,
+        "profanity_terms": "{\"crap\":3,\"damn\":1,\"piss off\":1}",
+        "favorite_profanity_term": "crap",
+        "favorite_profanity_term_hits": 3,
+        "bills_sponsored": 28,
+        "bills_passed": 0,
+        "bills_enacted": 0,
+        "passage_share": 0.0,
+        "enactment_share": 0.0,
+        "speaker_name": "Ms. SLOTKIN",
+        "party": "D",
+        "state": "MI",
+        "chamber": "senate",
+        "profanity_per_100k": 15.3661759734,
+        "member_url": "https://bioguide.congress.gov/search/bio/S001208"
+      },
+      {
         "rank": 8,
         "bioguide": "S001150",
-        "turns": 232,
-        "words": 113608,
-        "active_days": 63,
+        "turns": 236,
+        "words": 114391,
+        "active_days": 64,
         "profanity_hits": 17,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"bastard\":1,\"bastards\":1,\"damn\":7,\"damned\":4,\"hell of a\":3,\"pissing off\":1}",
@@ -9736,15 +9736,15 @@
         "party": "D",
         "state": "CA",
         "chamber": "senate",
-        "profanity_per_100k": 14.9637349482,
+        "profanity_per_100k": 14.8613090191,
         "member_url": "https://bioguide.congress.gov/search/bio/S001150"
       },
       {
         "rank": 9,
         "bioguide": "M001199",
-        "turns": 410,
-        "words": 49592,
-        "active_days": 29,
+        "turns": 421,
+        "words": 52426,
+        "active_days": 30,
         "profanity_hits": 7,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"damn\":7}",
@@ -9759,15 +9759,15 @@
         "party": "R",
         "state": "FL",
         "chamber": "house",
-        "profanity_per_100k": 14.1151798677,
+        "profanity_per_100k": 13.3521535116,
         "member_url": "https://bioguide.congress.gov/search/bio/M001199"
       },
       {
         "rank": 10,
         "bioguide": "R000614",
-        "turns": 303,
-        "words": 125177,
-        "active_days": 51,
+        "turns": 308,
+        "words": 125511,
+        "active_days": 52,
         "profanity_hits": 15,
         "profanity_quoted_hits": 2,
         "profanity_terms": "{\"crap\":3,\"crappy\":1,\"damn\":5,\"fricking\":1,\"frigging\":3,\"hell of a\":1,\"piss off\":1}",
@@ -9782,7 +9782,7 @@
         "party": "R",
         "state": "TX",
         "chamber": "house",
-        "profanity_per_100k": 11.9830320267,
+        "profanity_per_100k": 11.9511437245,
         "member_url": "https://bioguide.congress.gov/search/bio/R000614"
       },
       {
@@ -9834,9 +9834,9 @@
       {
         "rank": 13,
         "bioguide": "M001176",
-        "turns": 760,
-        "words": 267773,
-        "active_days": 86,
+        "turns": 761,
+        "words": 268143,
+        "active_days": 87,
         "profanity_hits": 29,
         "profanity_quoted_hits": 1,
         "profanity_terms": "{\"bullshit\":1,\"damn\":17,\"damned\":1,\"hell of a\":3,\"shit\":1,\"what the hell\":6}",
@@ -9851,15 +9851,15 @@
         "party": "D",
         "state": "OR",
         "chamber": "senate",
-        "profanity_per_100k": 10.8300687523,
+        "profanity_per_100k": 10.8151247655,
         "member_url": "https://bioguide.congress.gov/search/bio/M001176"
       },
       {
         "rank": 14,
         "bioguide": "R000608",
-        "turns": 136,
-        "words": 47297,
-        "active_days": 52,
+        "turns": 138,
+        "words": 47603,
+        "active_days": 53,
         "profanity_hits": 5,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"damn\":4,\"damned\":1}",
@@ -9874,15 +9874,15 @@
         "party": "D",
         "state": "NV",
         "chamber": "senate",
-        "profanity_per_100k": 10.5714950208,
+        "profanity_per_100k": 10.5035396929,
         "member_url": "https://bioguide.congress.gov/search/bio/R000608"
       },
       {
         "rank": 15,
         "bioguide": "T000476",
-        "turns": 167,
-        "words": 50866,
-        "active_days": 59,
+        "turns": 168,
+        "words": 51128,
+        "active_days": 60,
         "profanity_hits": 5,
         "profanity_quoted_hits": 3,
         "profanity_terms": "{\"bastards\":2,\"damn\":3}",
@@ -9897,7 +9897,7 @@
         "party": "R",
         "state": "NC",
         "chamber": "senate",
-        "profanity_per_100k": 9.8297487516,
+        "profanity_per_100k": 9.7793772493,
         "member_url": "https://bioguide.congress.gov/search/bio/T000476"
       },
       {
@@ -9926,9 +9926,9 @@
       {
         "rank": 17,
         "bioguide": "S000148",
-        "turns": 1341,
-        "words": 423572,
-        "active_days": 271,
+        "turns": 1344,
+        "words": 424066,
+        "active_days": 272,
         "profanity_hits": 38,
         "profanity_quoted_hits": 5,
         "profanity_terms": "{\"crap\":1,\"damn\":21,\"damned\":2,\"hell of a\":1,\"screw you\":1,\"what the hell\":12}",
@@ -9943,15 +9943,15 @@
         "party": "D",
         "state": "NY",
         "chamber": "senate",
-        "profanity_per_100k": 8.9713201061,
+        "profanity_per_100k": 8.9608692986,
         "member_url": "https://bioguide.congress.gov/search/bio/S000148"
       },
       {
         "rank": 18,
         "bioguide": "M001184",
-        "turns": 76,
-        "words": 47107,
-        "active_days": 20,
+        "turns": 85,
+        "words": 49582,
+        "active_days": 21,
         "profanity_hits": 4,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"damn\":4}",
@@ -9966,7 +9966,7 @@
         "party": "R",
         "state": "KY",
         "chamber": "house",
-        "profanity_per_100k": 8.4913070244,
+        "profanity_per_100k": 8.0674438304,
         "member_url": "https://bioguide.congress.gov/search/bio/M001184"
       },
       {
@@ -10018,9 +10018,9 @@
       {
         "rank": 21,
         "bioguide": "V000128",
-        "turns": 306,
-        "words": 125127,
-        "active_days": 86,
+        "turns": 307,
+        "words": 125164,
+        "active_days": 87,
         "profanity_hits": 9,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"damn\":7,\"what the hell\":2}",
@@ -10035,7 +10035,7 @@
         "party": "D",
         "state": "MD",
         "chamber": "senate",
-        "profanity_per_100k": 7.1926922247,
+        "profanity_per_100k": 7.1905659774,
         "member_url": "https://bioguide.congress.gov/search/bio/V000128"
       },
       {
@@ -10087,9 +10087,9 @@
       {
         "rank": 24,
         "bioguide": "L000273",
-        "turns": 146,
-        "words": 31460,
-        "active_days": 35,
+        "turns": 147,
+        "words": 31611,
+        "active_days": 36,
         "profanity_hits": 2,
         "profanity_quoted_hits": 0,
         "profanity_terms": "{\"damn\":2}",
@@ -10104,7 +10104,7 @@
         "party": "D",
         "state": "NM",
         "chamber": "house",
-        "profanity_per_100k": 6.3572790846,
+        "profanity_per_100k": 6.3269115181,
         "member_url": "https://bioguide.congress.gov/search/bio/L000273"
       },
       {
