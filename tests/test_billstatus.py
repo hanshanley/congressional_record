@@ -618,6 +618,14 @@ def test_routine_cli_enables_only_scheduled_listing_fallbacks(monkeypatch):
     update = _load_update_script()
     captured = {}
 
+    # Exercise a normal day in the 119th Congress, outside the rollover window.
+    class RoutineDate(dt.date):
+        @classmethod
+        def today(cls):
+            return cls(2026, 8, 3)
+
+    monkeypatch.setattr(update.dt, "date", RoutineDate)
+
     def fake_update(congresses, output, **kwargs):
         captured.update(
             congresses=congresses,
